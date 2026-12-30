@@ -1,0 +1,230 @@
+{
+  "Purple Blob": {
+    "collider": [-8, 0.6169, 16, 7.3831],
+    "shadow": [0, 7],
+    "animations": {
+      "move_up": "purpleblob_std",
+      "move_down": "purpleblob_std",
+      "move_side": "purpleblob_std",
+      "idle_up": "purpleblob_std",
+      "idle_down": "purpleblob_std",
+      "idle_side": "purpleblob_std"
+    },
+    "movement": {
+      "kind": "Random",
+      "only_when_player_moves": false,
+      "speed": 50,
+      "wobble": 20,
+      "turn_points": 3,
+      "max_seconds_in_direction": 2,
+      "direction": -53,
+      "chase_radius": 75
+    },
+    "unit": {
+      "title": "Purple Blob",
+      "sex": "Male",
+      "sprite": "PurpleBlob_0",
+      "life": 3,
+      "magic": 0,
+      "gold": 4,
+      "escape_percent": 60,
+      "ai": {
+        "attack": 43,
+        "defend": 41,
+        "item": 0,
+        "magic": 0,
+        "run": 16
+      },
+      "badges": [
+        {
+          "id": "attack1",
+          "equipped": true
+        },
+        {
+          "id": "defense1",
+          "equipped": true
+        },
+        {
+          "id": "health10",
+          "equipped": true
+        }
+      ],
+      "spells": [],
+      "items": []
+    },
+    "max_cohorts": 1,
+    "cohorts": []
+  },
+  "DeceptiveFlower": {
+    "collider": [-8, 0.6169, 16, 7.3831],
+    "shadow": [0, 6],
+    "animations": {
+      "move_up": "deceptiveflower_std",
+      "move_down": "deceptiveflower_std",
+      "move_side": "deceptiveflower_std",
+      "idle_up": "deceptiveflower_std",
+      "idle_down": "deceptiveflower_std",
+      "idle_side": "deceptiveflower_std"
+    },
+    "movement": {
+      "kind": "None",
+      "only_when_player_moves": false,
+      "speed": 200,
+      "wobble": 80,
+      "turn_points": 1,
+      "max_seconds_in_direction": 2,
+      "direction": 41,
+      "chase_radius": 5
+    },
+    "unit": {
+      "title": "Deceptive Flower",
+      "sex": "Female",
+      "sprite": "DeceptiveFlower_0",
+      "life": 3,
+      "magic": 0,
+      "gold": 2,
+      "escape_percent": 100,
+      "ai": {
+        "attack": 67,
+        "defend": 33,
+        "item": 0,
+        "magic": 0,
+        "run": 0
+      },
+      "badges": [
+        {
+          "id": "attack1",
+          "equipped": true
+        },
+        {
+          "id": "defense1",
+          "equipped": true
+        },
+        {
+          "id": "health10",
+          "equipped": true
+        }
+      ],
+      "spells": [],
+      "items": []
+    },
+    "max_cohorts": 4,
+    "cohorts": []
+  },
+  "CopperOrb": {
+    "collider": [-8, 0.6169, 16, 7.3831],
+    "shadow": [0, 11],
+    "animations": {
+      "move_up": "copperorb_std",
+      "move_down": "copperorb_std",
+      "move_side": "copperorb_std",
+      "idle_up": "copperorb_std",
+      "idle_down": "copperorb_std",
+      "idle_side": "copperorb_std"
+    },
+    "movement": {
+      "kind": "Random",
+      "only_when_player_moves": false,
+      "speed": 200,
+      "wobble": 80,
+      "turn_points": 1,
+      "max_seconds_in_direction": 2,
+      "direction": 41,
+      "chase_radius": 5
+    },
+    "unit": {
+      "title": "Copper Orb",
+      "sex": "Female",
+      "sprite": "CopperOrb_2",
+      "life": 4,
+      "magic": 10,
+      "gold": 5,
+      "escape_percent": 80,
+      "ai": {
+        "attack": 80,
+        "defend": 0,
+        "item": 0,
+        "magic": 20,
+        "run": 0
+      },
+      "badges": [
+        {
+          "id": "attack1",
+          "equipped": true
+        },
+        {
+          "id": "defense1",
+          "equipped": true
+        },
+        {
+          "id": "health10",
+          "equipped": true
+        }
+      ],
+      "spells": [
+        "sparks"
+      ],
+      "items": []
+    },
+    "max_cohorts": 1,
+    "cohorts": []
+  },
+  "SeaGoblin": {
+    "collider": [-6, 4, 12, 12],
+    "shadow": [0, 14],
+    "animations": {
+      "move_up": "seagoblin_up",
+      "move_down": "seagoblin_down",
+      "move_side": "seagoblin_side",
+      "idle_up": "seagoblin_up",
+      "idle_down": "seagoblin_idledown",
+      "idle_side": "seagoblin_side"
+    },
+    "movement": {
+      "kind": "Random",
+      "only_when_player_moves": false,
+      "speed": 50,
+      "wobble": 20,
+      "turn_points": 10,
+      "max_seconds_in_direction": 2,
+      "direction": -53,
+      "chase_radius": 112
+    },
+    "unit": {
+      "title": "Sea Goblin",
+      "sex": "Male",
+      "sprite": "SeaGoblin_16",
+      "life": 6,
+      "magic": 0,
+      "gold": 7,
+      "escape_percent": 40,
+      "ai": {
+        "attack": 60,
+        "defend": 40,
+        "item": 0,
+        "magic": 0,
+        "run": 0
+      },
+      "badges": [
+        {
+          "id": "attack1",
+          "equipped": true
+        },
+        {
+          "id": "defense1",
+          "equipped": true
+        },
+        {
+          "id": "health10",
+          "equipped": true
+        }
+      ],
+      "spells": [],
+      "items": []
+    },
+    "max_cohorts": 1,
+    "cohorts": [
+      "Purple Blob"
+    ]
+  }
+}

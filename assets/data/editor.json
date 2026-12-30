@@ -1,0 +1,3695 @@
+{
+  "grounds": [
+    {
+      "name": "Sand",
+      "layer": "Background",
+      "replaces": [
+        "Beach_11",
+        "Beach_12",
+        "Beach_13",
+        "Beach_14"
+      ],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Sea",
+      "layer": "Background",
+      "replaces": [],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Grass",
+      "layer": "Background",
+      "replaces": [],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Path",
+      "layer": "Background",
+      "replaces": [],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Stone",
+      "layer": "Background",
+      "replaces": [],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Water",
+      "layer": "Background",
+      "replaces": [],
+      "span": 4,
+      "thin": false,
+      "tall": false,
+      "solids": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Thicket",
+      "layer": "Wall",
+      "replaces": [],
+      "span": 8,
+      "thin": false,
+      "tall": true,
+      "solids": [
+        [],
+        [
+          [0, 0, 8, 12]
+        ],
+        [
+          [8, 0, 8, 12]
+        ],
+        [
+          [0, 0, 16, 12]
+        ],
+        [],
+        [
+          [0, 0, 8, 16]
+        ],
+        [
+          [8, 0, 8, 12]
+        ],
+        [
+          [0, 0, 8, 16],
+          [8, 0, 8, 12]
+        ],
+        [],
+        [
+          [0, 0, 8, 12]
+        ],
+        [
+          [8, 0, 8, 16]
+        ],
+        [
+          [0, 0, 8, 12],
+          [8, 0, 8, 16]
+        ],
+        [],
+        [
+          [0, 0, 8, 16]
+        ],
+        [
+          [8, 0, 8, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ]
+      ],
+      "tiles": [],
+      "planks": []
+    },
+    {
+      "name": "Stone wall",
+      "layer": "Wall",
+      "replaces": [],
+      "span": 1,
+      "thin": true,
+      "tall": false,
+      "solids": [
+        [],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ]
+      ],
+      "tiles": [
+        [],
+        [
+          "Beach_69"
+        ],
+        [
+          "Beach_67"
+        ],
+        [
+          "Beach_53"
+        ],
+        [
+          "Beach_63"
+        ],
+        [
+          "Beach_55"
+        ],
+        [],
+        [
+          "Beach_52"
+        ],
+        [
+          "Beach_61"
+        ],
+        [],
+        [
+          "Beach_57"
+        ],
+        [
+          "Beach_54"
+        ],
+        [
+          "Beach_59"
+        ],
+        [
+          "Beach_58"
+        ],
+        [
+          "Beach_60"
+        ],
+        [
+          "Beach_72"
+        ]
+      ],
+      "planks": []
+    },
+    {
+      "name": "Ship wall",
+      "layer": "Wall",
+      "replaces": [],
+      "span": 1,
+      "thin": true,
+      "tall": false,
+      "solids": [
+        [],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ]
+      ],
+      "tiles": [
+        [],
+        [
+          "Wall_Ship_1"
+        ],
+        [
+          "Wall_Ship_2"
+        ],
+        [
+          "Ship_52",
+          "Ship_65"
+        ],
+        [
+          "Wall_Ship_4"
+        ],
+        [
+          "Ship_67",
+          "Ship_69"
+        ],
+        [],
+        [
+          "Ship_51"
+        ],
+        [
+          "Wall_Ship_8"
+        ],
+        [],
+        [
+          "Ship_68",
+          "Ship_70"
+        ],
+        [
+          "Ship_66"
+        ],
+        [
+          "Ship_73",
+          "Ship_72"
+        ],
+        [
+          "Ship_71"
+        ],
+        [
+          "Ship_74"
+        ],
+        [
+          "Ship_55",
+          "Ship_54"
+        ]
+      ],
+      "planks": [
+        [
+          "Ship_55",
+          "Ship_54"
+        ],
+        [
+          "Ship_57",
+          "Ship_59"
+        ],
+        [
+          "Ship_63",
+          "Ship_62"
+        ],
+        [
+          "Ship_58",
+          "Ship_60"
+        ],
+        [
+          "Ship_53"
+        ],
+        [
+          "Ship_56"
+        ],
+        [
+          "Ship_61"
+        ],
+        [
+          "Ship_64"
+        ]
+      ]
+    },
+    {
+      "name": "Pit",
+      "layer": "Wall",
+      "replaces": [],
+      "span": 1,
+      "thin": true,
+      "tall": false,
+      "solids": [
+        [],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ],
+        [
+          [0, 0, 16, 16]
+        ]
+      ],
+      "tiles": [
+        [],
+        [
+          "Beach_78"
+        ],
+        [
+          "Beach_84"
+        ],
+        [
+          "Beach_83"
+        ],
+        [
+          "Beach_76"
+        ],
+        [
+          "Beach_77"
+        ],
+        [],
+        [
+          "Wall_Pit_7"
+        ],
+        [
+          "Beach_80"
+        ],
+        [],
+        [
+          "Beach_82"
+        ],
+        [
+          "Wall_Pit_11"
+        ],
+        [
+          "Beach_79"
+        ],
+        [
+          "Wall_Pit_13"
+        ],
+        [
+          "Wall_Pit_14"
+        ],
+        [
+          "Beach_81"
+        ]
+      ],
+      "planks": []
+    }
+  ],
+  "entities": [
+    {
+      "Npc": {
+        "name": "Young Boy Red",
+        "position": [0, 0],
+        "collider": [-9, 4, 18, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "youngboyred_back",
+          "move_down": "youngboyred_front",
+          "move_side": "youngboyred_side",
+          "idle_up": "youngboyred_back_idle",
+          "idle_down": "youngboyred_front_idle",
+          "idle_side": "youngboyred_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "young_boy_red_117282",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Green Man",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "greenman_back",
+          "move_down": "greenman_front",
+          "move_side": "greenman_side",
+          "idle_up": "greenman_back_idle",
+          "idle_down": "greenman_front_idle",
+          "idle_side": "greenman_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Old Man Purple",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "old_man_purple_back",
+          "move_down": "old_man_purple_front",
+          "move_side": "old_man_purple_side",
+          "idle_up": "old_man_purple_back_idle",
+          "idle_down": "old_man_purple_front_idle",
+          "idle_side": "old_man_purple_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "old_man_purple_310734",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Baker",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "baker_back",
+          "move_down": "baker_front",
+          "move_side": "baker_side",
+          "idle_up": "baker_back_idle",
+          "idle_down": "baker_front_idle",
+          "idle_side": "baker_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Farmer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "farmer_back",
+          "move_down": "farmer_front",
+          "move_side": "farmer_side",
+          "idle_up": "farmer_back_idle",
+          "idle_down": "farmer_front_idle",
+          "idle_side": "farmer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Shopkeeper",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "shopkeeper_back",
+          "move_down": "shopkeeper_front",
+          "move_side": "shopkeeper_side",
+          "idle_up": "shopkeeper_back_idle",
+          "idle_down": "shopkeeper_front_idle",
+          "idle_side": "shopkeeper_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Weaver",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "weaver_back",
+          "move_down": "weaver_front",
+          "move_side": "weaver_side",
+          "idle_up": "weaver_back_idle",
+          "idle_down": "weaver_front_idle",
+          "idle_side": "weaver_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Raider",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "raider_back",
+          "move_down": "raider_front",
+          "move_side": "raider_side",
+          "idle_up": "raider_back_idle",
+          "idle_down": "raider_front_idle",
+          "idle_side": "raider_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Jarl",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "jarl_back",
+          "move_down": "jarl_front",
+          "move_side": "jarl_side",
+          "idle_up": "jarl_back_idle",
+          "idle_down": "jarl_front_idle",
+          "idle_side": "jarl_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Shieldmaiden",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "shieldmaiden_back",
+          "move_down": "shieldmaiden_front",
+          "move_side": "shieldmaiden_side",
+          "idle_up": "shieldmaiden_back_idle",
+          "idle_down": "shieldmaiden_front_idle",
+          "idle_side": "shieldmaiden_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Huntress",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "huntress_back",
+          "move_down": "huntress_front",
+          "move_side": "huntress_side",
+          "idle_up": "huntress_back_idle",
+          "idle_down": "huntress_front_idle",
+          "idle_side": "huntress_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Fisher",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "fisher_back",
+          "move_down": "fisher_front",
+          "move_side": "fisher_side",
+          "idle_up": "fisher_back_idle",
+          "idle_down": "fisher_front_idle",
+          "idle_side": "fisher_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Elder",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "elder_back",
+          "move_down": "elder_front",
+          "move_side": "elder_side",
+          "idle_up": "elder_back_idle",
+          "idle_down": "elder_front_idle",
+          "idle_side": "elder_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Gatherer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "gatherer_back",
+          "move_down": "gatherer_front",
+          "move_side": "gatherer_side",
+          "idle_up": "gatherer_back_idle",
+          "idle_down": "gatherer_front_idle",
+          "idle_side": "gatherer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Healer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "healer_back",
+          "move_down": "healer_front",
+          "move_side": "healer_side",
+          "idle_up": "healer_back_idle",
+          "idle_down": "healer_front_idle",
+          "idle_side": "healer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Watcher",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "watcher_back",
+          "move_down": "watcher_front",
+          "move_side": "watcher_side",
+          "idle_up": "watcher_back_idle",
+          "idle_down": "watcher_front_idle",
+          "idle_side": "watcher_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Whisperer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "whisperer_back",
+          "move_down": "whisperer_front",
+          "move_side": "whisperer_side",
+          "idle_up": "whisperer_back_idle",
+          "idle_down": "whisperer_front_idle",
+          "idle_side": "whisperer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Priestess",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "priestess_back",
+          "move_down": "priestess_front",
+          "move_side": "priestess_side",
+          "idle_up": "priestess_back_idle",
+          "idle_down": "priestess_front_idle",
+          "idle_side": "priestess_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Prophet",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "prophet_back",
+          "move_down": "prophet_front",
+          "move_side": "prophet_side",
+          "idle_up": "prophet_back_idle",
+          "idle_down": "prophet_front_idle",
+          "idle_side": "prophet_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Blacksmith",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "blacksmith_back",
+          "move_down": "blacksmith_front",
+          "move_side": "blacksmith_side",
+          "idle_up": "blacksmith_back_idle",
+          "idle_down": "blacksmith_front_idle",
+          "idle_side": "blacksmith_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Guard",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "guard_back",
+          "move_down": "guard_front",
+          "move_side": "guard_side",
+          "idle_up": "guard_back_idle",
+          "idle_down": "guard_front_idle",
+          "idle_side": "guard_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Innkeeper",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "innkeeper_back",
+          "move_down": "innkeeper_front",
+          "move_side": "innkeeper_side",
+          "idle_up": "innkeeper_back_idle",
+          "idle_down": "innkeeper_front_idle",
+          "idle_side": "innkeeper_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Grandmother",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "grandmother_back",
+          "move_down": "grandmother_front",
+          "move_side": "grandmother_side",
+          "idle_up": "grandmother_back_idle",
+          "idle_down": "grandmother_front_idle",
+          "idle_side": "grandmother_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Seamstress",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "seamstress_back",
+          "move_down": "seamstress_front",
+          "move_side": "seamstress_side",
+          "idle_up": "seamstress_back_idle",
+          "idle_down": "seamstress_front_idle",
+          "idle_side": "seamstress_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Merchant",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "merchant_back",
+          "move_down": "merchant_front",
+          "move_side": "merchant_side",
+          "idle_up": "merchant_back_idle",
+          "idle_down": "merchant_front_idle",
+          "idle_side": "merchant_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Teacher",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "teacher_back",
+          "move_down": "teacher_front",
+          "move_side": "teacher_side",
+          "idle_up": "teacher_back_idle",
+          "idle_down": "teacher_front_idle",
+          "idle_side": "teacher_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Florist",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "florist_back",
+          "move_down": "florist_front",
+          "move_side": "florist_side",
+          "idle_up": "florist_back_idle",
+          "idle_down": "florist_front_idle",
+          "idle_side": "florist_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Doctor",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "doctor_back",
+          "move_down": "doctor_front",
+          "move_side": "doctor_side",
+          "idle_up": "doctor_back_idle",
+          "idle_down": "doctor_front_idle",
+          "idle_side": "doctor_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Captain",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "captain_back",
+          "move_down": "captain_front",
+          "move_side": "captain_side",
+          "idle_up": "captain_back_idle",
+          "idle_down": "captain_front_idle",
+          "idle_side": "captain_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Deckhand",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "deckhand_back",
+          "move_down": "deckhand_front",
+          "move_side": "deckhand_side",
+          "idle_up": "deckhand_back_idle",
+          "idle_down": "deckhand_front_idle",
+          "idle_side": "deckhand_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Navigator",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "navigator_back",
+          "move_down": "navigator_front",
+          "move_side": "navigator_side",
+          "idle_up": "navigator_back_idle",
+          "idle_down": "navigator_front_idle",
+          "idle_side": "navigator_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Swabbie",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "swabbie_back",
+          "move_down": "swabbie_front",
+          "move_side": "swabbie_side",
+          "idle_up": "swabbie_back_idle",
+          "idle_down": "swabbie_front_idle",
+          "idle_side": "swabbie_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Berserker",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "berserker_back",
+          "move_down": "berserker_front",
+          "move_side": "berserker_side",
+          "idle_up": "berserker_back_idle",
+          "idle_down": "berserker_front_idle",
+          "idle_side": "berserker_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Skald",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "skald_back",
+          "move_down": "skald_front",
+          "move_side": "skald_side",
+          "idle_up": "skald_back_idle",
+          "idle_down": "skald_front_idle",
+          "idle_side": "skald_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Brewer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "brewer_back",
+          "move_down": "brewer_front",
+          "move_side": "brewer_side",
+          "idle_up": "brewer_back_idle",
+          "idle_down": "brewer_front_idle",
+          "idle_side": "brewer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Chieftess",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "chieftess_back",
+          "move_down": "chieftess_front",
+          "move_side": "chieftess_side",
+          "idle_up": "chieftess_back_idle",
+          "idle_down": "chieftess_front_idle",
+          "idle_side": "chieftess_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Hunter",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "hunter_back",
+          "move_down": "hunter_front",
+          "move_side": "hunter_side",
+          "idle_up": "hunter_back_idle",
+          "idle_down": "hunter_front_idle",
+          "idle_side": "hunter_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Drummer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "drummer_back",
+          "move_down": "drummer_front",
+          "move_side": "drummer_side",
+          "idle_up": "drummer_back_idle",
+          "idle_down": "drummer_front_idle",
+          "idle_side": "drummer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Potter",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "potter_back",
+          "move_down": "potter_front",
+          "move_side": "potter_side",
+          "idle_up": "potter_back_idle",
+          "idle_down": "potter_front_idle",
+          "idle_side": "potter_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Storyteller",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "storyteller_back",
+          "move_down": "storyteller_front",
+          "move_side": "storyteller_side",
+          "idle_up": "storyteller_back_idle",
+          "idle_down": "storyteller_front_idle",
+          "idle_side": "storyteller_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Enforcer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "enforcer_back",
+          "move_down": "enforcer_front",
+          "move_side": "enforcer_side",
+          "idle_up": "enforcer_back_idle",
+          "idle_down": "enforcer_front_idle",
+          "idle_side": "enforcer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Novice",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "novice_back",
+          "move_down": "novice_front",
+          "move_side": "novice_side",
+          "idle_up": "novice_back_idle",
+          "idle_down": "novice_front_idle",
+          "idle_side": "novice_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Oracle",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "oracle_back",
+          "move_down": "oracle_front",
+          "move_side": "oracle_side",
+          "idle_up": "oracle_back_idle",
+          "idle_down": "oracle_front_idle",
+          "idle_side": "oracle_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "King",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "king_back",
+          "move_down": "king_front",
+          "move_side": "king_side",
+          "idle_up": "king_back_idle",
+          "idle_down": "king_front_idle",
+          "idle_side": "king_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Queen",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "queen_back",
+          "move_down": "queen_front",
+          "move_side": "queen_side",
+          "idle_up": "queen_back_idle",
+          "idle_down": "queen_front_idle",
+          "idle_side": "queen_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Princess",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "princess_back",
+          "move_down": "princess_front",
+          "move_side": "princess_side",
+          "idle_up": "princess_back_idle",
+          "idle_down": "princess_front_idle",
+          "idle_side": "princess_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Knight",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "knight_back",
+          "move_down": "knight_front",
+          "move_side": "knight_side",
+          "idle_up": "knight_back_idle",
+          "idle_down": "knight_front_idle",
+          "idle_side": "knight_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Jester",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "jester_back",
+          "move_down": "jester_front",
+          "move_side": "jester_side",
+          "idle_up": "jester_back_idle",
+          "idle_down": "jester_front_idle",
+          "idle_side": "jester_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Mayor",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "mayor_back",
+          "move_down": "mayor_front",
+          "move_side": "mayor_side",
+          "idle_up": "mayor_back_idle",
+          "idle_down": "mayor_front_idle",
+          "idle_side": "mayor_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Nun",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "nun_back",
+          "move_down": "nun_front",
+          "move_side": "nun_side",
+          "idle_up": "nun_back_idle",
+          "idle_down": "nun_front_idle",
+          "idle_side": "nun_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Monk",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "monk_back",
+          "move_down": "monk_front",
+          "move_side": "monk_side",
+          "idle_up": "monk_back_idle",
+          "idle_down": "monk_front_idle",
+          "idle_side": "monk_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Miner",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "miner_back",
+          "move_down": "miner_front",
+          "move_side": "miner_side",
+          "idle_up": "miner_back_idle",
+          "idle_down": "miner_front_idle",
+          "idle_side": "miner_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Lumberjack",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "lumberjack_back",
+          "move_down": "lumberjack_front",
+          "move_side": "lumberjack_side",
+          "idle_up": "lumberjack_back_idle",
+          "idle_down": "lumberjack_front_idle",
+          "idle_side": "lumberjack_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Milkmaid",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "milkmaid_back",
+          "move_down": "milkmaid_front",
+          "move_side": "milkmaid_side",
+          "idle_up": "milkmaid_back_idle",
+          "idle_down": "milkmaid_front_idle",
+          "idle_side": "milkmaid_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Painter",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "painter_back",
+          "move_down": "painter_front",
+          "move_side": "painter_side",
+          "idle_up": "painter_back_idle",
+          "idle_down": "painter_front_idle",
+          "idle_side": "painter_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Tailor",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "tailor_back",
+          "move_down": "tailor_front",
+          "move_side": "tailor_side",
+          "idle_up": "tailor_back_idle",
+          "idle_down": "tailor_front_idle",
+          "idle_side": "tailor_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Nanny",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "nanny_back",
+          "move_down": "nanny_front",
+          "move_side": "nanny_side",
+          "idle_up": "nanny_back_idle",
+          "idle_down": "nanny_front_idle",
+          "idle_side": "nanny_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Trader",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "trader_back",
+          "move_down": "trader_front",
+          "move_side": "trader_side",
+          "idle_up": "trader_back_idle",
+          "idle_down": "trader_front_idle",
+          "idle_side": "trader_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Stargazer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "stargazer_back",
+          "move_down": "stargazer_front",
+          "move_side": "stargazer_side",
+          "idle_up": "stargazer_back_idle",
+          "idle_down": "stargazer_front_idle",
+          "idle_side": "stargazer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Nomad",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "nomad_back",
+          "move_down": "nomad_front",
+          "move_side": "nomad_side",
+          "idle_up": "nomad_back_idle",
+          "idle_down": "nomad_front_idle",
+          "idle_side": "nomad_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Dancer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "dancer_back",
+          "move_down": "dancer_front",
+          "move_side": "dancer_side",
+          "idle_up": "dancer_back_idle",
+          "idle_down": "dancer_front_idle",
+          "idle_side": "dancer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Pirate",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "pirate_back",
+          "move_down": "pirate_front",
+          "move_side": "pirate_side",
+          "idle_up": "pirate_back_idle",
+          "idle_down": "pirate_front_idle",
+          "idle_side": "pirate_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Gunner",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "gunner_back",
+          "move_down": "gunner_front",
+          "move_side": "gunner_side",
+          "idle_up": "gunner_back_idle",
+          "idle_down": "gunner_front_idle",
+          "idle_side": "gunner_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Quartermaster",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "quartermaster_back",
+          "move_down": "quartermaster_front",
+          "move_side": "quartermaster_side",
+          "idle_up": "quartermaster_back_idle",
+          "idle_down": "quartermaster_front_idle",
+          "idle_side": "quartermaster_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Lookout",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "lookout_back",
+          "move_down": "lookout_front",
+          "move_side": "lookout_side",
+          "idle_up": "lookout_back_idle",
+          "idle_down": "lookout_front_idle",
+          "idle_side": "lookout_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Cook",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "cook_back",
+          "move_down": "cook_front",
+          "move_side": "cook_side",
+          "idle_up": "cook_back_idle",
+          "idle_down": "cook_front_idle",
+          "idle_side": "cook_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Trapper",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "trapper_back",
+          "move_down": "trapper_front",
+          "move_side": "trapper_side",
+          "idle_up": "trapper_back_idle",
+          "idle_down": "trapper_front_idle",
+          "idle_side": "trapper_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Shipwright",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "shipwright_back",
+          "move_down": "shipwright_front",
+          "move_side": "shipwright_side",
+          "idle_up": "shipwright_back_idle",
+          "idle_down": "shipwright_front_idle",
+          "idle_side": "shipwright_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Seer",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "seer_back",
+          "move_down": "seer_front",
+          "move_side": "seer_side",
+          "idle_up": "seer_back_idle",
+          "idle_down": "seer_front_idle",
+          "idle_side": "seer_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Rower",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "rower_back",
+          "move_down": "rower_front",
+          "move_side": "rower_side",
+          "idle_up": "rower_back_idle",
+          "idle_down": "rower_front_idle",
+          "idle_side": "rower_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Chief",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "chief_back",
+          "move_down": "chief_front",
+          "move_side": "chief_side",
+          "idle_up": "chief_back_idle",
+          "idle_down": "chief_front_idle",
+          "idle_side": "chief_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Warrior",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "warrior_back",
+          "move_down": "warrior_front",
+          "move_side": "warrior_side",
+          "idle_up": "warrior_back_idle",
+          "idle_down": "warrior_front_idle",
+          "idle_side": "warrior_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Diver",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "diver_back",
+          "move_down": "diver_front",
+          "move_side": "diver_side",
+          "idle_up": "diver_back_idle",
+          "idle_down": "diver_front_idle",
+          "idle_side": "diver_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Acolyte",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "acolyte_back",
+          "move_down": "acolyte_front",
+          "move_side": "acolyte_side",
+          "idle_up": "acolyte_back_idle",
+          "idle_down": "acolyte_front_idle",
+          "idle_side": "acolyte_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Npc": {
+        "name": "Herald",
+        "position": [0, 0],
+        "collider": [-6, 4, 12, 12],
+        "shadow": [0, 15],
+        "animations": {
+          "move_up": "herald_back",
+          "move_down": "herald_front",
+          "move_side": "herald_side",
+          "idle_up": "herald_back_idle",
+          "idle_down": "herald_front_idle",
+          "idle_side": "herald_side_idle"
+        },
+        "movement": "FacePlayer",
+        "dialogue": "green_man_188964",
+        "appears_after": null,
+        "gone_after": null,
+        "steps": [
+          {
+            "op": "Say",
+            "text": "Hello.",
+            "next": null
+          }
+        ]
+      }
+    },
+    {
+      "Chest": {
+        "id": 311211686,
+        "position": [0, 0],
+        "collider": [-8, -4, 16, 12],
+        "closed_sprite": "Ship_76",
+        "open_sprite": "Ship_78",
+        "gold": 5,
+        "item": null
+      }
+    },
+    {
+      "SavePoint": {
+        "position": [0, 0],
+        "collider": [-8, -3.0623, 16, 10.1245],
+        "sprite": "SavePoint",
+        "glow": [
+          [1, 1, 1],
+          [0, 0.3649, 1]
+        ],
+        "glow_speed": 2
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -8, 16, 16],
+        "opening": "Down",
+        "sprite": "Object_LadderHole_0",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-4, -6, 8, 14],
+        "opening": "Down",
+        "sprite": "Door_Ladder",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -4, 14, 8],
+        "opening": "Left",
+        "sprite": "Ship_50",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-4, -6, 8, 14],
+        "opening": "Down",
+        "sprite": "Beach_68",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-4, -8, 8, 14],
+        "opening": "Up",
+        "sprite": "Beach_62",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -4, 14, 8],
+        "opening": "Left",
+        "sprite": "Beach_64",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-6, -4, 14, 8],
+        "opening": "Right",
+        "sprite": "Beach_66",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-11, -8, 22, 16],
+        "opening": "Down",
+        "sprite": "ThicketPath_Down",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -8, 16, 16],
+        "opening": "Left",
+        "sprite": "ThicketPath_Left",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -8, 16, 16],
+        "opening": "Right",
+        "sprite": "ThicketPath_Right",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-11, -8, 22, 16],
+        "opening": "Up",
+        "sprite": "ThicketPath_Up",
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Door": {
+        "tag": "",
+        "position": [0, 0],
+        "collider": [-8, -8, 16, 16],
+        "opening": "Down",
+        "sprite": null,
+        "load": "DoorToDoor",
+        "to_level": "Beach",
+        "to_door": "",
+        "blocked_text": ""
+      }
+    },
+    {
+      "Object": {
+        "name": "palm",
+        "position": [0, 0],
+        "frames": [
+          "Entity_palm"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-4, 8, 11, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "palm 2",
+        "position": [0, 0],
+        "frames": [
+          "Entity_palm_2"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, 8, 12, 15],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "small palm",
+        "position": [0, 0],
+        "frames": [
+          "Entity_small_palm"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-3, 0, 8, 15],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "small palm 2",
+        "position": [0, 0],
+        "frames": [
+          "Entity_small_palm_2"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-4, 0, 10, 12],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach rock",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachRock_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, -3, 16, 11],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach rock 2",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachRock2_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, -8, 15, 11],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "driftwood",
+        "position": [0, 0],
+        "frames": [
+          "Object_Driftwood_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -6, 13, 14],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "driftwood 2",
+        "position": [0, 0],
+        "frames": [
+          "Object_Driftwood2_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -6, 15, 13],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach plant",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachPlant_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach plant 2",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachPlant2_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach plant 3",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachPlant3_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "beach grass",
+        "position": [0, 0],
+        "frames": [
+          "Object_BeachGrass_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "shell",
+        "position": [0, 0],
+        "frames": [
+          "Object_Shell_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "coal",
+        "position": [0, 0],
+        "frames": [
+          "Object_Coal_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "puddles",
+        "position": [0, 0],
+        "frames": [
+          "Object_Puddles_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "green bottle",
+        "position": [0, 0],
+        "frames": [
+          "Object_GreenBottle_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "worm",
+        "position": [0, 0],
+        "frames": [
+          "Object_Worm_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "starfish",
+        "position": [0, 0],
+        "frames": [
+          "Object_Starfish_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dark spots",
+        "position": [0, 0],
+        "frames": [
+          "Object_DarkSpots_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dark spots 2",
+        "position": [0, 0],
+        "frames": [
+          "Object_DarkSpots2_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dark spots 3",
+        "position": [0, 0],
+        "frames": [
+          "Object_DarkSpots3_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dark spots 4",
+        "position": [0, 0],
+        "frames": [
+          "Object_DarkSpots4_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "mast",
+        "position": [0, 0],
+        "frames": [
+          "Entity_mast"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [1, 40, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "short mast",
+        "position": [0, 0],
+        "frames": [
+          "Entity_short_mast"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [1, 24, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "tall post",
+        "position": [0, 0],
+        "frames": [
+          "Entity_tall_post"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, 8, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "post",
+        "position": [0, 0],
+        "frames": [
+          "Entity_post"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, 0, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "barrel",
+        "position": [0, 0],
+        "frames": [
+          "Object_Barrel_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -8, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "water barrel",
+        "position": [0, 0],
+        "frames": [
+          "Object_WaterBarrel_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -8, 14, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "ladder",
+        "position": [0, 0],
+        "frames": [
+          "Entity_ladder"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 0, 16, 16],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "statue 1",
+        "position": [0, 0],
+        "frames": [
+          "Stone_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 3.5, 16, 10],
+        "shadow": [0, 12]
+      }
+    },
+    {
+      "Object": {
+        "name": "statue 2",
+        "position": [0, 0],
+        "frames": [
+          "Stone_1"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 3.5, 16, 10],
+        "shadow": [0, 12]
+      }
+    },
+    {
+      "Object": {
+        "name": "statue 3",
+        "position": [0, 0],
+        "frames": [
+          "Stone_6"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 3.5, 16, 10],
+        "shadow": [0, 12]
+      }
+    },
+    {
+      "Object": {
+        "name": "statue 4",
+        "position": [0, 0],
+        "frames": [
+          "Stone_7"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 3.5, 16, 10],
+        "shadow": [0, 12]
+      }
+    },
+    {
+      "Object": {
+        "name": "statue 5",
+        "position": [0, 0],
+        "frames": [
+          "Stone_8"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 3.5, 16, 10],
+        "shadow": [0, 12]
+      }
+    },
+    {
+      "Object": {
+        "name": "tree",
+        "position": [0, 0],
+        "frames": [
+          "Entity_tree"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-10, 19, 20, 12],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "tree2",
+        "position": [0, 0],
+        "frames": [
+          "Entity_tree2"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, 20, 14, 11],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "banana",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_banana_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-6, 5, 12, 10],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "fern",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_fern_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "bush",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_bush_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "berries",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_berries_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "redflower",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_redflower_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "pinkflower",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_pinkflower_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "paleflower",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_paleflower_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "tuft",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_tuft_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "tuft2",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_tuft2_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "shrooms",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_shrooms_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "rock",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_rock_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -4, 14, 11],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "rubble",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_rubble_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-6, -3, 12, 10],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "stump",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_stump_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-7, -4, 14, 11],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "log",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_log_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-15, -3, 30, 10],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "drift",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_drift_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-14, -3, 28, 9],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "altar",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_altar_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-21, -4, 42, 19],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "pillar",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_pillar_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 5, 16, 10],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "broken",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_broken_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-8, 5, 16, 10],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "falls",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_falls_0_0",
+          "Jungle_falls_0_1",
+          "Jungle_falls_0_2",
+          "Jungle_falls_0_3"
+        ],
+        "fps": 7,
+        "flip_x": false,
+        "collider": [-32, -24, 64, 48],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "lily",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_lily_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "boat",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_boat_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [-20, -12, 40, 24],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "pool",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_pool_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "crab",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_crab_0_0",
+          "Jungle_crab_0_1"
+        ],
+        "fps": 1.5,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "coconut",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_coconut_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "spiral",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_spiral_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dollar",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_dollar_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "bottle",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_bottle_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "dune",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_dune_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, 8, 0, 0],
+        "shadow": null
+      }
+    },
+    {
+      "Object": {
+        "name": "ripples",
+        "position": [0, 0],
+        "frames": [
+          "Jungle_ripples_0_0"
+        ],
+        "fps": 0,
+        "flip_x": false,
+        "collider": [0, -8, 0, 0],
+        "shadow": null
+      }
+    }
+  ],
+  "lifted": [
+    "Beach_15",
+    "Beach_16",
+    "Beach_17",
+    "Beach_18",
+    "Beach_19",
+    "Beach_2",
+    "Beach_20",
+    "Beach_21",
+    "Beach_22",
+    "Beach_23",
+    "Beach_24",
+    "Beach_25",
+    "Beach_26",
+    "Beach_27",
+    "Beach_28",
+    "Beach_29",
+    "Beach_3",
+    "Beach_30",
+    "Beach_31",
+    "Beach_32",
+    "Beach_33",
+    "Beach_34",
+    "Beach_35",
+    "Beach_36",
+    "Beach_37",
+    "Beach_38",
+    "Beach_39",
+    "Beach_4",
+    "Beach_40",
+    "Beach_41",
+    "Beach_42",
+    "Beach_43",
+    "Beach_44",
+    "Beach_51",
+    "Beach_62",
+    "Beach_64",
+    "Beach_66",
+    "Beach_68",
+    "Beach_7",
+    "Beach_8",
+    "Ship_0",
+    "Ship_1",
+    "Ship_15",
+    "Ship_16",
+    "Ship_21",
+    "Ship_22",
+    "Ship_25",
+    "Ship_26",
+    "Ship_32",
+    "Ship_33",
+    "Ship_50",
+    "Ship_7",
+    "Ship_75",
+    "Ship_76",
+    "Ship_77",
+    "Ship_78",
+    "Ship_8"
+  ],
+  "on_top": [
+    "Object_SmallPool_0"
+  ],
+  "moving": [
+    { "name": "Sea", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_9", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_10", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_47", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_48", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_49", "frames": 12, "fps": 6.0 },
+    { "name": "Beach_50", "frames": 12, "fps": 6.0 },
+    { "name": "Object_SmallPool_0", "frames": 12, "fps": 6.0 }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "start_level": "ShipTop",
+  "start_position": [0, 0],
+  "view_height": 300,
+  "cell": 16,
+  "checkpoints": [
+    "Talked to man at bottom of boat",
+    "Told man where Eric is"
+  ],
+  "player": {
+    "walk_speed": 56.25,
+    "dash_speed": 112.5,
+    "collider": [-6, 4, 12, 12],
+    "interaction": [-10, -6, 20, 22],
+    "animations": {
+      "move_up": "player_up",
+      "move_down": "player_down",
+      "move_side": "player_side",
+      "idle_up": "player_idleup",
+      "idle_down": "player_idledown",
+      "idle_side": "player_idleside"
+    },
+    "unit": {
+      "title": "Owen",
+      "sex": "Male",
+      "sprite": "Player_16",
+      "life": 10,
+      "magic": 0,
+      "gold": 0,
+      "escape_percent": 0,
+      "ai": {
+        "attack": 75,
+        "defend": 25,
+        "item": 0,
+        "magic": 0,
+        "run": 0
+      },
+      "badges": [
+        {
+          "id": "attack1",
+          "equipped": true
+        },
+        {
+          "id": "defense1",
+          "equipped": true
+        },
+        {
+          "id": "health10",
+          "equipped": true
+        }
+      ],
+      "spells": [],
+      "items": []
+    }
+  },
+  "shadow": {
+    "sprite": "Shadow",
+    "offset": [0, 15],
+    "alpha": 0.5882
+  },
+  "battle": {
+    "attack_text": [
+      "Player attacks Enemy.",
+      "Player lunges at Enemy.",
+      "Player charges at Enemy.",
+      "Player strikes at Enemy.",
+      "Player leaps at Enemy.",
+      "Player goes after Enemy.",
+      "Player rushes toward Enemy."
+    ],
+    "defend_text": [
+      "Player is on defense.",
+      "Player braces for impact.",
+      "Player raises his guard.",
+      "Player gets ready to block.",
+      "Player holds his ground.",
+      "Player hunkers down.",
+      "Player keeps a close eye on Enemy."
+    ],
+    "run_text": [
+      "Player attempts to run from Enemy.",
+      "Player tries to escape from Enemy.",
+      "Player makes a break for it.",
+      "Player turns to flee from Enemy.",
+      "Player looks for a way out.",
+      "Player tries to slip past Enemy.",
+      "Player decides this fight isn't worth it."
+    ],
+    "badges_text": [
+      "Player changes badges.",
+      "Player swaps badges.",
+      "Player tries a new set of badges.",
+      "Player pins on something different.",
+      "Player has a new plan for Enemy.",
+      "Player rethinks his badges.",
+      "Player gets the right badges out."
+    ],
+    "hit_sound": "hit.wav"
+  },
+  "type_sound": "keypress.wav"
+}

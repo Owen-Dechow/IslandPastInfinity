@@ -1,0 +1,172 @@
+{
+  "young_boy_red_117282": [
+    {
+      "op": "CheckpointFulfilled",
+      "checkpoint": "Talked to man at bottom of boat",
+      "then": 1,
+      "else": 2
+    },
+    {
+      "op": "Say",
+      "text": "WE'RE GOING DOWN! WE'RE GOING DOWN!",
+      "next": 3
+    },
+    {
+      "op": "Say",
+      "text": "Captin! We arn't going to make it what should we do!?!",
+      "next": null
+    },
+    {
+      "op": "ShakeCamera",
+      "seconds": 0.5,
+      "intensity": 2.5,
+      "decay": false,
+      "next": 4
+    },
+    {
+      "op": "ShakeCamera",
+      "seconds": 0.5,
+      "intensity": 5,
+      "decay": false,
+      "next": 5
+    },
+    {
+      "op": "ShakeCamera",
+      "seconds": 0.5,
+      "intensity": 7.5,
+      "decay": false,
+      "next": 6
+    },
+    {
+      "op": "ShakeCamera",
+      "seconds": 0.5,
+      "intensity": 10,
+      "decay": false,
+      "next": 7
+    },
+    {
+      "op": "ToggleOverlay",
+      "on": true,
+      "shake": 10,
+      "fade_volume": true,
+      "instant": false,
+      "next": 8
+    },
+    {
+      "op": "Wait",
+      "seconds": 2,
+      "next": 9
+    },
+    {
+      "op": "ChangeScene",
+      "level": "Beach",
+      "position": [0, 0],
+      "save": true,
+      "next": null
+    }
+  ],
+  "green_man_188964": [
+    {
+      "op": "CheckpointFulfilled",
+      "checkpoint": "Told man where Eric is",
+      "then": 1,
+      "else": 2
+    },
+    {
+      "op": "Say",
+      "text": "I FOUND DEREK",
+      "next": 3
+    },
+    {
+      "op": "Say",
+      "text": "The boat is taking on water.",
+      "next": 4
+    },
+    {
+      "op": "GetObject",
+      "object": "Eric",
+      "key": "eric",
+      "next": 5
+    },
+    {
+      "op": "Say",
+      "text": "I'm not sure we can take much more.",
+      "next": null
+    },
+    {
+      "op": "AnimateObject",
+      "key": "eric",
+      "animation": "player_player_s",
+      "next": null
+    }
+  ],
+  "green_man_385544": [
+    {
+      "op": "Say",
+      "text": "I FOUND ERIC!",
+      "next": null
+    }
+  ],
+  "old_man_purple_310734": [
+    {
+      "op": "Say",
+      "text": "Captin! The ship is lost there's nothing we can do!",
+      "next": 1
+    },
+    {
+      "op": "FulfillCheckpoint",
+      "checkpoint": "Talked to man at bottom of boat",
+      "next": null
+    }
+  ],
+  "green_man_380262": [
+    {
+      "op": "Say",
+      "text": "Where's Eric? Where's Eric?",
+      "next": 1
+    },
+    {
+      "op": "Ask",
+      "prompt": "Have you seen my twin Eric?",
+      "choices": [
+        "Yes, he's on the deck.",
+        "No, I haven't.",
+        "You have a twin?"
+      ],
+      "allow_cancel": false,
+      "next": 2
+    },
+    {
+      "op": "AnswerIndexIs",
+      "answers": [0, 1],
+      "then": 3,
+      "else": 4
+    },
+    {
+      "op": "AnswerIndexIs",
+      "answers": [0],
+      "then": 5,
+      "else": 6
+    },
+    {
+      "op": "Say",
+      "text": "Yeah, he looks just like me.",
+      "next": null
+    },
+    {
+      "op": "Say",
+      "text": "Thank you Captin!",
+      "next": 7
+    },
+    {
+      "op": "Say",
+      "text": "Where could he be!?!",
+      "next": null
+    },
+    {
+      "op": "FulfillCheckpoint",
+      "checkpoint": "Told man where Eric is",
+      "next": null
+    }
+  ]
+}

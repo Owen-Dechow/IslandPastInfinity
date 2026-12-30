@@ -1,0 +1,602 @@
+{
+  "attack1": {
+    "title": "Badge of Fire",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_1"
+  },
+  "defense1": {
+    "title": "Eye of Protection",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_0"
+  },
+  "health10": {
+    "title": "Elixir of Life",
+    "kind": "Health",
+    "power": 10,
+    "sprite": "Badges_2"
+  },
+  "flame": {
+    "title": "Living Flame",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_3"
+  },
+  "drop": {
+    "title": "Healing Drop",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_4"
+  },
+  "bolt": {
+    "title": "Lightning Bolt",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_5"
+  },
+  "snowflake": {
+    "title": "Frost Ward",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_6"
+  },
+  "sun": {
+    "title": "Morning Sun",
+    "kind": "Health",
+    "power": 5,
+    "sprite": "Badges_7"
+  },
+  "moon": {
+    "title": "Quiet Moon",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_8"
+  },
+  "star": {
+    "title": "Falling Star",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_9"
+  },
+  "crack": {
+    "title": "Shattered Stone",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_10"
+  },
+  "seed": {
+    "title": "Sleeping Seed",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_11"
+  },
+  "red_eye": {
+    "title": "Angry Eye",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_12"
+  },
+  "sword": {
+    "title": "Trusty Sword",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_13"
+  },
+  "axe": {
+    "title": "Twin Axe",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_14"
+  },
+  "bow": {
+    "title": "Hunter's Bow",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_15"
+  },
+  "spear": {
+    "title": "Long Spear",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_16"
+  },
+  "trident": {
+    "title": "Sea Trident",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_17"
+  },
+  "hammer": {
+    "title": "Heavy Hammer",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_18"
+  },
+  "blades": {
+    "title": "Crossed Blades",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_19"
+  },
+  "net": {
+    "title": "Iron Net",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_20"
+  },
+  "moss": {
+    "title": "Old Moss",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_21"
+  },
+  "hide": {
+    "title": "Leather Hide",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_22"
+  },
+  "shield": {
+    "title": "Knight's Shield",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_23"
+  },
+  "helmet": {
+    "title": "Iron Helmet",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_24"
+  },
+  "crown": {
+    "title": "Royal Crown",
+    "kind": "Health",
+    "power": 10,
+    "sprite": "Badges_25"
+  },
+  "boot": {
+    "title": "Sturdy Boot",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_26"
+  },
+  "armor": {
+    "title": "Plate Armor",
+    "kind": "Defense",
+    "power": 3,
+    "sprite": "Badges_27"
+  },
+  "ring": {
+    "title": "Lucky Ring",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_28"
+  },
+  "gem": {
+    "title": "Flawless Gem",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_29"
+  },
+  "leaf": {
+    "title": "Green Leaf",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_30"
+  },
+  "tree": {
+    "title": "Great Oak",
+    "kind": "Health",
+    "power": 6,
+    "sprite": "Badges_31"
+  },
+  "flower": {
+    "title": "Wild Flower",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_32"
+  },
+  "mushroom": {
+    "title": "Red Mushroom",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_33"
+  },
+  "clover": {
+    "title": "Lucky Clover",
+    "kind": "Health",
+    "power": 4,
+    "sprite": "Badges_34"
+  },
+  "acorn": {
+    "title": "Tiny Acorn",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_35"
+  },
+  "cactus": {
+    "title": "Prickly Cactus",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_36"
+  },
+  "palm": {
+    "title": "Island Palm",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_37"
+  },
+  "mountain": {
+    "title": "High Mountain",
+    "kind": "Defense",
+    "power": 3,
+    "sprite": "Badges_38"
+  },
+  "wheat": {
+    "title": "Golden Wheat",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_39"
+  },
+  "fish": {
+    "title": "Fresh Fish",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_40"
+  },
+  "anchor": {
+    "title": "Heavy Anchor",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_41"
+  },
+  "shell": {
+    "title": "Pretty Shell",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_42"
+  },
+  "wave": {
+    "title": "Crashing Wave",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_43"
+  },
+  "crab": {
+    "title": "Snappy Crab",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_44"
+  },
+  "octopus": {
+    "title": "Deep Octopus",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_45"
+  },
+  "ship": {
+    "title": "Little Ship",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_46"
+  },
+  "wheel": {
+    "title": "Captain's Wheel",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_47"
+  },
+  "pearl": {
+    "title": "Hidden Pearl",
+    "kind": "Health",
+    "power": 4,
+    "sprite": "Badges_48"
+  },
+  "coral": {
+    "title": "Living Coral",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_49"
+  },
+  "cloud": {
+    "title": "Rain Cloud",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_50"
+  },
+  "rainbow": {
+    "title": "Rainbow",
+    "kind": "Health",
+    "power": 5,
+    "sprite": "Badges_51"
+  },
+  "comet": {
+    "title": "Blazing Comet",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_52"
+  },
+  "wings": {
+    "title": "White Wings",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_53"
+  },
+  "planet": {
+    "title": "Far Planet",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_54"
+  },
+  "tornado": {
+    "title": "Wild Tornado",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_55"
+  },
+  "arrow": {
+    "title": "Swift Arrow",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_56"
+  },
+  "compass": {
+    "title": "True Compass",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_57"
+  },
+  "hourglass": {
+    "title": "Slow Hourglass",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_58"
+  },
+  "bell": {
+    "title": "Warning Bell",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_59"
+  },
+  "skull": {
+    "title": "Grinning Skull",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_60"
+  },
+  "paw": {
+    "title": "Bear Paw",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_61"
+  },
+  "cat": {
+    "title": "Alley Cat",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_62"
+  },
+  "bat": {
+    "title": "Cave Bat",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_63"
+  },
+  "snake": {
+    "title": "Venom Snake",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_64"
+  },
+  "bird": {
+    "title": "Song Bird",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_65"
+  },
+  "spider": {
+    "title": "Sneaky Spider",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_66"
+  },
+  "demon": {
+    "title": "Horned Demon",
+    "kind": "Attack",
+    "power": 3,
+    "sprite": "Badges_67"
+  },
+  "butterfly": {
+    "title": "Butterfly",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_68"
+  },
+  "turtle": {
+    "title": "Old Turtle",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_69"
+  },
+  "heart": {
+    "title": "Brave Heart",
+    "kind": "Health",
+    "power": 6,
+    "sprite": "Badges_70"
+  },
+  "potion": {
+    "title": "Strong Potion",
+    "kind": "Health",
+    "power": 4,
+    "sprite": "Badges_71"
+  },
+  "book": {
+    "title": "Spell Book",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_72"
+  },
+  "scroll": {
+    "title": "Ancient Scroll",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_73"
+  },
+  "wand": {
+    "title": "Magic Wand",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_74"
+  },
+  "rune": {
+    "title": "Secret Rune",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_75"
+  },
+  "orb": {
+    "title": "Seer's Orb",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_76"
+  },
+  "candle": {
+    "title": "Last Candle",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_77"
+  },
+  "infinity": {
+    "title": "Endless Loop",
+    "kind": "Health",
+    "power": 8,
+    "sprite": "Badges_78"
+  },
+  "ankh": {
+    "title": "Ankh of Life",
+    "kind": "Health",
+    "power": 7,
+    "sprite": "Badges_79"
+  },
+  "key": {
+    "title": "Rusty Key",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_80"
+  },
+  "coin": {
+    "title": "Lucky Coin",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_81"
+  },
+  "chest": {
+    "title": "Treasure Chest",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_82"
+  },
+  "lantern": {
+    "title": "Warm Lantern",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_83"
+  },
+  "lock": {
+    "title": "Iron Lock",
+    "kind": "Defense",
+    "power": 2,
+    "sprite": "Badges_84"
+  },
+  "pickaxe": {
+    "title": "Miner's Pickaxe",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_85"
+  },
+  "gear": {
+    "title": "Turning Gear",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_86"
+  },
+  "trophy": {
+    "title": "Champion's Cup",
+    "kind": "Health",
+    "power": 5,
+    "sprite": "Badges_87"
+  },
+  "flag": {
+    "title": "Battle Flag",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_88"
+  },
+  "dice": {
+    "title": "Loaded Dice",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_89"
+  },
+  "apple": {
+    "title": "Crisp Apple",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_90"
+  },
+  "drumstick": {
+    "title": "Roast Drumstick",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_91"
+  },
+  "music": {
+    "title": "Happy Tune",
+    "kind": "Health",
+    "power": 2,
+    "sprite": "Badges_92"
+  },
+  "carrot": {
+    "title": "Crunchy Carrot",
+    "kind": "Health",
+    "power": 1,
+    "sprite": "Badges_93"
+  },
+  "mask": {
+    "title": "Sly Mask",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_94"
+  },
+  "smile": {
+    "title": "Big Smile",
+    "kind": "Health",
+    "power": 3,
+    "sprite": "Badges_95"
+  },
+  "target": {
+    "title": "Bullseye",
+    "kind": "Attack",
+    "power": 2,
+    "sprite": "Badges_96"
+  },
+  "castle": {
+    "title": "Stone Castle",
+    "kind": "Defense",
+    "power": 3,
+    "sprite": "Badges_97"
+  },
+  "ghost": {
+    "title": "Friendly Ghost",
+    "kind": "Defense",
+    "power": 1,
+    "sprite": "Badges_98"
+  },
+  "sparkle": {
+    "title": "Bright Sparkle",
+    "kind": "Attack",
+    "power": 1,
+    "sprite": "Badges_99"
+  }
+}
